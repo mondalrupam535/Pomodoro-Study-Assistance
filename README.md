@@ -1,4 +1,4 @@
-# Student Study Assistance System
+# 📚 Student Study Assistance System
 
 A Python-based CLI application designed to help students organize their study workflow, manage notes, solve doubts using AI, and stay productive with built-in study tools.
 
